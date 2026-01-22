@@ -1,16 +1,34 @@
-## Hi there 👋
+## Hi, I’m Sana 👋
 
-<!--
-**rasheedsana/rasheedsana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Computer Science student with a background in IT support and a strong interest in problem solving, security, and practical software development. I enjoy working on projects that help me apply what I learn in class to real world scenarios.
 
-Here are some ideas to get you started:
+### Areas of Interest
+- Software development
+- IT and technical support
+- Cybersecurity fundamentals
+- Problem solving and debugging
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Programming Languages
+- Java
+- C++
+- Python
+- SQL (basic)
+
+### Tools and Technologies
+- Git and GitHub
+- VS Code and Eclipse
+- Linux and command line
+- Windows and macOS environments
+
+### Projects
+Most of my repositories are course related or practice projects focused on building strong fundamentals. I am continuously updating my work as I learn new concepts and technologies.
+
+### Currently Learning
+- Advanced programming concepts
+- Data structures and algorithms
+- Cybersecurity and system fundamentals
+
+### Let’s Connect
+- LinkedIn: ((https://www.linkedin.com/in/rasheedsana/))
+- Email: (sanasheed123@gmail.com)
+
